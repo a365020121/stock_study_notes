@@ -1,0 +1,10 @@
+.DS_Store
+
+# Raw source books and full-text OCR are not published in this open repo.
+study_notes/github_books/
+study_notes/ocr_md/
+
+# Keep copyrighted binary book formats out of Git history.
+*.epub
+*.mobi
+*.pdf
